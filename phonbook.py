@@ -1,10 +1,11 @@
 
 print(f"===== PHONE BOOK =====\n1.Add contact\n2.Show contacts\n3.Search contact\n4.Delete contact\n5.Exit")
+contacts={}
 while True:
   user=int(input('Choose an option :' ))
   if user == 1 :
     print('Add contact')
-    contacts={}
+   
     while True:
      user_name = input('Enter name : ')
      user_phone=input('Enter phone number : ')
